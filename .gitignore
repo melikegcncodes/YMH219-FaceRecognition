@@ -1,0 +1,16 @@
+# Visual Studio ve derleme çıktıları
+.vs/
+[Bb]in/
+[Oo]bj/
+packages/
+*.user
+*.suo
+*.pdb
+
+# Yerel yüz örnekleri
+Ornekler/
+ornekler.xml
+
+# macOS dosyaları
+.DS_Store
+._*
