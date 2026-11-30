@@ -2,6 +2,18 @@
 
 YMH219 dersi için geliştirilen C# Windows Forms yüz algılama ve tanıma uygulaması. Kamera görüntüsü veya seçilen bir fotoğraf üzerinde yüzleri bulur; yerel örneklerle eğitilen LBPH modeliyle etiket tahmini yapar.
 
+## Derlenmiş Release sürümü
+
+**v1.0.0 · Windows · x64**: [Derlenmiş Release ZIP’ini indir](https://github.com/melikegcncodes/YMH219-FaceRecognition/releases/download/v1.0.0/YMH219-FaceRecognition-Release-Windows-x64.zip).
+
+1. ZIP dosyasının tamamını bir klasöre çıkarın.
+2. İçindeki `FaceRecognition.exe` dosyasını çalıştırın.
+3. EXE ile birlikte gelen `.config`, DLL ve varsa `Models` klasörünü aynı dosya düzeninde tutun.
+
+Gereksinimler: Windows ve **.NET Framework 4.7.2** veya uyumlu daha yeni sürümü. Hazır paketi çalıştırmak için Visual Studio kurulumu gerekmez.
+
+[Sürüm ayrıntıları ve SHA-256 doğrulama dosyası](https://github.com/melikegcncodes/YMH219-FaceRecognition/releases/tag/v1.0.0).
+
 ## Teknolojiler
 
 - C#, Windows Forms, .NET Framework 4.7.2, x64
