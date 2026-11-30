@@ -48,6 +48,8 @@ Tanıma ekranında iki etiket için toplam **17 örnek** görülür: **Melike 11
 
 30 Kasım 2026 tarihinde son kaynaklar Windows ortamında çözüm dosyasından **Release/x64 olarak 0 hata ve 0 uyarıyla** derlendi. Aynı servis kodu ile hazırlanan ayrı doğrulama projesinde 28 kontrol geçti: yerel OpenCV yükleme, XML/veri okuma, hatalı dosya ve örneklerin reddedilmesi, sentetik görüntülerle LBPH eğitimi/tahmini ve mavi butonların başlangıç durumu. Bu otomatik kontroller gerçek yüz tanıma doğruluğu ölçümü değildir. Gerçek kamera çalışması ve tanıma sonucu yukarıdaki kullanıcı ekran görüntülerinde gösterilmiştir.
 
+Farklı bilgisayarda açıp çalıştırma denemesi de öğrenci tarafından tamamlanmış ve çalıştığı bildirilmiştir.
+
 ## Sınırlılıklar ve veri konumu
 
 - Eğitim amaçlı yerel bir demodur. Yalnızca kendi yüzünüzün veya bu denemeye izin veren gönüllülerin görüntülerini kullanın.
